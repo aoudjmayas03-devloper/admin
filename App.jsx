@@ -2,7 +2,7 @@ import { HashRouter, NavLink, Navigate, Route, Routes } from "react-router-dom";
 import { AuthProvider, STAFF, useAuth } from "./auth.jsx";
 import { LANGS, LangProvider, useI18n } from "./i18n.jsx";
 import { Logo, Spinner } from "./ui.jsx";
-import Login, { Enroll } from "./pages/Login.jsx";
+import Login from "./Login.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
 import PlantsList from "./pages/PlantsList.jsx";
 import PlantEdit from "./pages/PlantEdit.jsx";
